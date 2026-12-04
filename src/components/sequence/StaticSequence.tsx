@@ -77,7 +77,7 @@ export function StaticSequence({ title, images, focus, services, menuHref }: Pro
             ))}
           </ul>
           <div data-fade className="justify-self-center">
-            <CtaPill label="View the menu" href={menuHref} />
+            <CtaPill label="View the class guide" href={menuHref} />
           </div>
         </div>
       </section>

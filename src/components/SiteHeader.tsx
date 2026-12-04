@@ -61,8 +61,6 @@ export function SiteHeader() {
           <NavLink item={links.about} pathname={pathname} className="hidden md:inline" />
           <a
             href={book.href}
-            target="_blank"
-            rel="noopener noreferrer"
             className="roll-host pointer-events-auto hidden md:inline"
           >
             <RollText>{book.label}</RollText>

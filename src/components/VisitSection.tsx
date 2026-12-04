@@ -1,4 +1,4 @@
-import { book, site, visit, whatsapp } from "@/content/site";
+import { book, phone, site, visit } from "@/content/site";
 import { Monogram } from "./Brand";
 import { CtaPill } from "./CtaPill";
 
@@ -34,7 +34,7 @@ export function VisitSection({
             </h2>
             <p data-reveal="up" data-reveal-delay="0.2" className="mx-auto mt-3 max-w-xs text-sm leading-relaxed text-umber md:mx-0">{visit.questions}</p>
             <div data-reveal="up" data-reveal-delay="0.3" className="mt-7 flex flex-wrap justify-center gap-3 md:justify-start">
-              <CtaPill label="WhatsApp" href={whatsapp.href} external variant="solid-dark" />
+              <CtaPill label={phone.label} href={phone.href} variant="solid-dark" />
               <CtaPill label="Instagram" href={site.instagramUrl} external variant="outline-dark" />
             </div>
           </div>
@@ -45,7 +45,7 @@ export function VisitSection({
           <p data-reveal="lines" data-reveal-delay="0.35" className="max-w-md text-3xl leading-[1] font-bold tracking-[-0.035em] uppercase lg:text-4xl">
             {site.invitation}
           </p>
-          <CtaPill label={book.cta} href={book.href} external />
+          <CtaPill label={book.cta} href={book.href} />
         </div>
       </div>
     </section>

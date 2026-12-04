@@ -6,7 +6,7 @@ import { galleryPage } from "@/content/site";
 
 export const metadata: Metadata = {
   title: "Gallery",
-  description: "Inside Elara Haus: treatment rooms, the sculpt studio and moments from our classes in Lekki, Lagos.",
+  description: "Inside Mova Haus: the studio and moments from our classes in Jahi, Abuja.",
 };
 
 export default function GalleryPage() {
@@ -14,7 +14,7 @@ export default function GalleryPage() {
     <main id="top" className="flex-1">
       <PageIntro eyebrow="Gallery" heading="Inside the Haus">
         <p data-reveal="up" data-reveal-delay="0.3" className="mt-8 max-w-xl text-xl font-medium tracking-[-0.01em] text-umber">
-          Treatment rooms, the studio and our classes.
+          The studio and our classes.
         </p>
       </PageIntro>
       <section aria-label="Photos" className="bg-cream px-2 pb-20 sm:px-3 md:pb-28">

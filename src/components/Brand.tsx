@@ -20,12 +20,12 @@ function maskStyle(src: string, aspect: number): CSSProperties {
   };
 }
 
-/** The ELARA wordmark. */
+/** The wordmark. The image file still shows the old ELARA mark until a Mova Haus logo is supplied. */
 export function Logo({ className = "h-4" }: { className?: string }) {
   return (
     <span
       role="img"
-      aria-label="Elara Haus"
+      aria-label="Mova Haus"
       className={`inline-block bg-current align-middle ${className}`}
       style={maskStyle("/images/logo-elara.png", 921 / 242)}
     />

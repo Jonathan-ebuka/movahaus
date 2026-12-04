@@ -263,7 +263,7 @@ export function HeroIntro({ title, words, images, mobileImages, intro, tiles, bo
             </span>
           </h1>
           <div data-hero-cta data-intro-hide className="mt-10 hidden flex-wrap justify-center gap-3 md:flex">
-            <CtaPill label={book.label} href={book.href} external />
+            <CtaPill label={book.label} href={book.href} />
             <CtaPill label={menu.label} href={menu.href} variant="outline" />
           </div>
         </div>

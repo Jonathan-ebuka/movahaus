@@ -2,7 +2,7 @@ import { HeroIntro } from "@/components/HeroIntro";
 import { ScrollCue } from "@/components/ScrollCue";
 import { VisitSection } from "@/components/VisitSection";
 import { GallerySequence } from "@/components/sequence/GallerySequence";
-import { book, gallerySequence, hero, links, services } from "@/content/site";
+import { book, gallerySequence, hero, links, menuHighlights } from "@/content/site";
 
 export default function Home() {
   return (
@@ -24,7 +24,7 @@ export default function Home() {
           images={gallerySequence.images}
           focus={gallerySequence.focus}
           marker={gallerySequence.marker}
-          services={services}
+          services={menuHighlights}
           menuHref={links.menu.href}
         />
 
