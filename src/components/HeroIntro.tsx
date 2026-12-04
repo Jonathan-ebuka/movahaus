@@ -31,7 +31,7 @@ type Props = {
   title: readonly string[];
   /** Buttons under the headline. */
   book: { label: string; href: string };
-  menu: { label: string; href: string };
+  call: { label: string; href: string };
   /** Tiny labels shown left, centre and right while the photo opens. */
   words: readonly [string, string, string];
   /** Background photos, shown one after another; the intro opens on the first. */
@@ -53,7 +53,7 @@ type Props = {
  * On repeat visits in the same session, or with reduced motion, it skips to
  * the final state with a short fade.
  */
-export function HeroIntro({ title, words, images, mobileImages, intro, tiles, book, menu }: Props) {
+export function HeroIntro({ title, words, images, mobileImages, intro, tiles, book, call }: Props) {
   const root = useRef<HTMLElement>(null);
   const titleRef = useRef<HTMLHeadingElement>(null);
   const imageRef = useRef<HTMLImageElement>(null);
@@ -264,7 +264,7 @@ export function HeroIntro({ title, words, images, mobileImages, intro, tiles, bo
           </h1>
           <div data-hero-cta data-intro-hide className="mt-10 hidden flex-wrap justify-center gap-3 md:flex">
             <CtaPill label={book.label} href={book.href} />
-            <CtaPill label={menu.label} href={menu.href} variant="outline" />
+            <CtaPill label={call.label} href={call.href} variant="outline" />
           </div>
         </div>
 

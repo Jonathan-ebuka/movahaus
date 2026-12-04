@@ -8,7 +8,6 @@ import { useRef } from "react";
 import { prefersReducedMotion } from "@/lib/pageVisible";
 
 type Props = {
-  tag: string;
   title: string[];
   color: string;
   image: { src: string; alt: string };

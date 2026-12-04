@@ -10,11 +10,14 @@ import { CtaPill } from "./CtaPill";
 export function VisitSection({
   hideTextOnMobile = false,
   hideTextOnDesktop = false,
+  cta = book,
 }: {
   /** Show only the invitation card on phones. */
   hideTextOnMobile?: boolean;
   /** Show only the invitation card, centred, on tablet and desktop. */
   hideTextOnDesktop?: boolean;
+  /** The invitation card's button; booking by default. */
+  cta?: { label: string; href: string };
 } = {}) {
   return (
     <section id="visit" className="scroll-mt-16 px-5 py-20 sm:px-8 sm:py-28">
@@ -45,7 +48,7 @@ export function VisitSection({
           <p data-reveal="lines" data-reveal-delay="0.35" className="max-w-md text-3xl leading-[1] font-bold tracking-[-0.035em] uppercase lg:text-4xl">
             {site.invitation}
           </p>
-          <CtaPill label={book.cta} href={book.href} />
+          <CtaPill label={cta.label} href={cta.href} />
         </div>
       </div>
     </section>

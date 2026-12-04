@@ -9,16 +9,16 @@ import { prefersReducedMotion, whenPageVisible } from "@/lib/pageVisible";
 
 gsap.registerPlugin(useGSAP, ScrollTrigger);
 
-type Props = { tag: string; title: string[]; image: { src: string; alt: string } };
+type Props = { title: string[]; image: { src: string; alt: string } };
 
 /**
- * Accent-coloured hero: boxed tag and a huge three-line title bottom-left,
+ * Accent-coloured hero: a huge three-line title bottom-left,
  * a small photo bottom-right. Scrolling pins the hero while the photo grows
  * from its bottom-right corner to fill the screen and the title slides away
  * beneath it; then it unpins and the page carries on. Phones get the same
  * growth without the pin.
  */
-export function CaseHero({ tag, title, image }: Props) {
+export function CaseHero({ title, image }: Props) {
   const root = useRef<HTMLElement>(null);
 
   useGSAP(
@@ -29,7 +29,6 @@ export function CaseHero({ tag, title, image }: Props) {
       const img = q("[data-hero-img]")[0];
       const titleEl = q("[data-hero-title]")[0];
       const lines = q("[data-hero-line]");
-      const tagEl = q("[data-hero-tag]")[0];
       const desktop = window.matchMedia("(min-width: 768px)").matches;
 
       // The photo is a full-screen layer clipped down to the thumbnail.
@@ -46,7 +45,7 @@ export function CaseHero({ tag, title, image }: Props) {
 
       if (prefersReducedMotion()) {
         whenPageVisible().then(() =>
-          gsap.to([tagEl, media, ...lines], { opacity: 1, y: 0, yPercent: 0, duration: 0.3 }),
+          gsap.to([media, ...lines], { opacity: 1, y: 0, yPercent: 0, duration: 0.3 }),
         );
         return;
       }
@@ -55,7 +54,6 @@ export function CaseHero({ tag, title, image }: Props) {
       whenPageVisible().then(() => {
         gsap
           .timeline()
-          .fromTo(tagEl, { opacity: 0 }, { opacity: 1, duration: 0.5, ease: "power2.out" })
           .fromTo(lines, { y: 0, yPercent: 110 }, { y: 0, yPercent: 0, duration: 0.9, stagger: 0.08, ease: "power4.out" }, 0.1)
           .fromTo(
             media,
@@ -90,12 +88,6 @@ export function CaseHero({ tag, title, image }: Props) {
         data-hero-title
         className="absolute inset-x-4 bottom-[calc(104px+29vw+20px)] md:inset-x-6 md:bottom-6"
       >
-        <p
-          data-hero-tag
-          className="mb-4 inline-block text-[12px] leading-none font-medium tracking-[0.06em] uppercase opacity-0"
-        >
-          {tag}
-        </p>
         <h1 className="text-[14vw] leading-[0.9] font-bold tracking-[-0.045em] uppercase md:text-[10vw]">
           {title.map((line) => (
             <span key={line} className="block overflow-hidden">

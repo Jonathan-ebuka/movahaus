@@ -9,6 +9,13 @@ const nextConfig: NextConfig = {
     formats: ["image/avif", "image/webp"],
   },
   partialPrefetching: true,
+  // The booking flow used to live at /book/request and the class list at /menu.
+  async redirects() {
+    return [
+      { source: "/book/request", destination: "/book", permanent: false },
+      { source: "/menu", destination: "/book", permanent: false },
+    ];
+  },
   turbopack: {
     rules: {
       "*.css": {
