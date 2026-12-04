@@ -4,7 +4,7 @@ import { PageIntro } from "@/components/PageIntro";
 import { CtaPill } from "@/components/CtaPill";
 import { ServiceCard } from "@/components/ServiceCard";
 import { VisitSection } from "@/components/VisitSection";
-import { menu, phone, services } from "@/content/site";
+import { bookingFlowHref, menu, phone, services } from "@/content/site";
 
 export const metadata: Metadata = {
   title: "Book now",
@@ -34,18 +34,18 @@ export default function BookPage() {
         </div>
       </section>
 
-      <section aria-label="Classes, memberships and private sessions" className="bg-white px-5 py-16 sm:px-8 sm:py-24">
-        <div data-reveal="stagger" className="mx-auto grid max-w-6xl gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      <section aria-label="Classes, memberships and private sessions" className="bg-white px-2 py-16 sm:px-8 sm:py-24">
+        <div data-reveal="stagger" className="mx-auto grid max-w-6xl grid-cols-2 gap-2 md:grid-cols-3 md:gap-3 lg:grid-cols-4">
           {services.map((service, index) => (
             <ServiceCard key={service.name} service={service} index={index} />
           ))}
-          <div className="flex flex-col justify-between gap-10 rounded-[10px] bg-umber p-6 text-cream sm:p-7 lg:col-span-2">
+          <div className="col-span-2 flex flex-col justify-between gap-8 rounded-[10px] bg-umber p-5 text-cream sm:p-7">
             <p className="text-[12px] font-medium uppercase">{menu.help.label}</p>
             <p className="max-w-xl text-2xl leading-[1.05] font-bold tracking-[-0.03em] uppercase md:text-4xl">
               {menu.help.text}
             </p>
             <div>
-              <CtaPill label={phone.label} href={phone.href} />
+              <div className="flex flex-wrap gap-3"><CtaPill label="Request a booking" href={bookingFlowHref} /><CtaPill label={phone.label} href={phone.href} variant="outline" /></div>
             </div>
           </div>
         </div>

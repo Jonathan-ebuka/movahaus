@@ -85,12 +85,15 @@ export const links = {
 /** Footer links, in order. */
 export const nav = [links.about, links.gallery, links.book] as const;
 
+/** The booking flow; `?service=<slug of the name>` preselects a service. */
+export const bookingFlowHref = "/book/request";
+
 /** Booking buttons go to the Book now page (classes, prices and how to book). */
 export const book = links.book;
 
 export const menu = {
   heading: "Find your flow",
-  intro: "Reformer, mat Pilates, yoga and specials, with single session prices. Call 07039220290 to book.",
+  intro: "Reformer, mat Pilates, yoga and specials, with single session prices. Pick one to request a booking, or call 07039220290.",
   /** The closing card of the grid. */
   help: {
     label: "Which class is right for you?",
@@ -118,7 +121,19 @@ export type Service = {
   duration?: string;
   /** e.g. "₦23,000 per session" — optional, shown when set */
   price?: string;
+  /** Where it sits in the booking flow; left out for things that aren't booked (the café). */
+  group?: BookingGroup;
+  /** A choice of offering, each with its own price (the class packs). */
+  options?: { label: string; price: string }[];
 };
+
+export type BookingGroup = "Classes" | "Private sessions" | "Memberships";
+
+/** Booking requests go to the studio on WhatsApp, prefilled with the details. */
+export const bookingRequest = {
+  whatsappNumber: "2347039220290",
+  note: "Your spot isn’t confirmed until we reply. We’ll confirm the class time and payment details with you.",
+} as const;
 
 /**
  * Every card on the Classes page, in order: classes, private sessions,
@@ -127,6 +142,7 @@ export type Service = {
 export const services: Service[] = [
   {
     name: "Mova Burn",
+    group: "Classes",
     category: "Reformer",
     illustration: "sculpt",
     price: "₦23,000 per session",
@@ -135,6 +151,7 @@ export const services: Service[] = [
   },
   {
     name: "Hot Haus",
+    group: "Classes",
     category: "Mat Pilates",
     illustration: "sculpt",
     price: "₦13,500 per session",
@@ -143,6 +160,7 @@ export const services: Service[] = [
   },
   {
     name: "Flow Haus",
+    group: "Classes",
     category: "Yoga",
     illustration: "sculpt",
     price: "₦13,500 per session",
@@ -151,6 +169,7 @@ export const services: Service[] = [
   },
   {
     name: "Mama Mova",
+    group: "Classes",
     category: "Special",
     illustration: "sculpt",
     price: "₦20,000 per session",
@@ -159,6 +178,7 @@ export const services: Service[] = [
   },
   {
     name: "Private Reformer",
+    group: "Private sessions",
     category: "Private session",
     illustration: "sculpt",
     price: "₦50,000 per private session",
@@ -167,6 +187,7 @@ export const services: Service[] = [
   },
   {
     name: "Private Mat Pilates",
+    group: "Private sessions",
     category: "Private session",
     illustration: "sculpt",
     price: "₦35,000 per private session",
@@ -175,6 +196,7 @@ export const services: Service[] = [
   },
   {
     name: "Private Yoga",
+    group: "Private sessions",
     category: "Private session",
     illustration: "sculpt",
     price: "₦35,000 per private session",
@@ -183,24 +205,37 @@ export const services: Service[] = [
   },
   {
     name: "Mova Five",
+    group: "Memberships",
     category: "5 class pack",
     illustration: "sculpt",
-    price: "Mat Pilates ₦65,500 · Yoga ₦65,500 · Reformer ₦113,000",
+    price: "From ₦65,500",
+    options: [
+      { label: "Mat Pilates", price: "₦65,500" },
+      { label: "Yoga", price: "₦65,500" },
+      { label: "Reformer", price: "₦113,000" },
+    ],
     duration: "Valid for one month",
     description:
       "Five sessions in one offering of your choice. A flexible, no-pressure way to build your rhythm.",
   },
   {
     name: "Mova Ten",
+    group: "Memberships",
     category: "10 class pack",
     illustration: "sculpt",
-    price: "Mat Pilates ₦133,000 · Yoga ₦133,000 · Reformer ₦228,000",
+    price: "From ₦133,000",
+    options: [
+      { label: "Mat Pilates", price: "₦133,000" },
+      { label: "Yoga", price: "₦133,000" },
+      { label: "Reformer", price: "₦228,000" },
+    ],
     duration: "Valid for one month",
     description:
       "Ten sessions in one offering of your choice. Made for the regular mover who knows what she loves.",
   },
   {
     name: "Haus Members",
+    group: "Memberships",
     category: "Unlimited",
     illustration: "sculpt",
     price: "₦300,000",
@@ -210,6 +245,7 @@ export const services: Service[] = [
   },
   {
     name: "Discova Mova",
+    group: "Memberships",
     category: "Intro offer",
     illustration: "sculpt",
     price: "₦50,000",

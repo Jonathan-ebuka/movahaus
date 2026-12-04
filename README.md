@@ -15,6 +15,10 @@ npm run lint
 
 All copy lives in `src/content/site.ts` — studio details, the class guide (classes, private sessions, memberships and the café), visit details and the gallery list. The About page copy is in `src/content/about-story.ts`.
 
+## Booking
+
+`/book` lists every class, private session and membership; each card opens the booking flow at `/book/request?service=<slug>`. The flow (`src/components/booking/BookingFlow.tsx`) walks through service, date and time, details and review, then opens WhatsApp with the request written out for the studio. The WhatsApp number and the note shown to visitors are in `bookingRequest` in `src/content/site.ts`; swap the last step for a real booking or payment service when one is chosen.
+
 ## Scroll sequence
 
 The home page's gallery is a scroll-driven sequence built with GSAP ScrollTrigger and Lenis smooth scrolling (`src/components/sequence/`):
