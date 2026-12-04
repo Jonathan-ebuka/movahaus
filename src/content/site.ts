@@ -85,38 +85,14 @@ export const links = {
 /** Footer links, in order. */
 export const nav = [links.about, links.gallery, links.book] as const;
 
-/** The booking flow; `?service=<slug of the name>` preselects a service. */
-export const bookingFlowHref = "/book/request";
-
-/** Booking buttons go to the Book now page (classes, prices and how to book). */
+/** Booking buttons go to the booking page; `?service=<slug of the name>` preselects a service. */
 export const book = links.book;
-
-export const menu = {
-  heading: "Find your flow",
-  intro: "Reformer, mat Pilates, yoga and specials, with single session prices. Pick one to request a booking, or call 07039220290.",
-  /** The closing card of the grid. */
-  help: {
-    label: "Which class is right for you?",
-    text: "Reformer: Mova Burn. Mat Pilates: Hot Haus. Yoga: Flow Haus. Mothers: Mama Mova.",
-  },
-} as const;
-
-/** Which line drawing a service's card shows (see ServiceIllustration). */
-export type ServiceIllustration =
-  | "sculpt"
-  | "iv"
-  | "weight"
-  | "skin"
-  | "injectables"
-  | "laser"
-  | "teeth";
 
 export type Service = {
   name: string;
   description: string;
   /** Label in the card's top corner. */
   category: string;
-  illustration: ServiceIllustration;
   /** e.g. "60 min" — optional, shown when set */
   duration?: string;
   /** e.g. "₦23,000 per session" — optional, shown when set */
@@ -136,15 +112,14 @@ export const bookingRequest = {
 } as const;
 
 /**
- * Every card on the Classes page, in order: classes, private sessions,
- * memberships, then the café. All membership packs are valid for one month.
+ * Everything on the booking page, in order: classes, private sessions,
+ * memberships, then the café (listed for reference, not booked). All membership packs are valid for one month.
  */
 export const services: Service[] = [
   {
     name: "Mova Burn",
     group: "Classes",
     category: "Reformer",
-    illustration: "sculpt",
     price: "₦23,000 per session",
     description:
       "Our high-energy reformer class. Spring-loaded resistance, flowing sequences and smart cardio bursts sculpt the core, glutes and legs while building long, lean strength. Low-impact on the joints, big on results. Every move comes with options, so beginners and seasoned movers all leave glowing.",
@@ -153,7 +128,6 @@ export const services: Service[] = [
     name: "Hot Haus",
     group: "Classes",
     category: "Mat Pilates",
-    illustration: "sculpt",
     price: "₦13,500 per session",
     description:
       "Mat Pilates with a modern, non-classical twist. Dynamic, flowing exercises build deep core strength, posture and flexibility, and the heat comes from you: the movement itself builds a warm, energising sweat. Expect to feel stronger, taller and wonderfully worked out.",
@@ -162,7 +136,6 @@ export const services: Service[] = [
     name: "Flow Haus",
     group: "Classes",
     category: "Yoga",
-    illustration: "sculpt",
     price: "₦13,500 per session",
     description:
       "A breath-led yoga flow that links movement, strength and stillness. Move through energising sequences to build mobility and balance, then land in a calm, grounding close. A reset for the body and mind, suitable for all levels.",
@@ -171,7 +144,6 @@ export const services: Service[] = [
     name: "Mama Mova",
     group: "Classes",
     category: "Special",
-    illustration: "sculpt",
     price: "₦20,000 per session",
     description:
       "A class made just for mothers. Supportive, nurturing movement to rebuild strength, ease tension and reconnect with your body, in a warm community of women who understand. A space to move, breathe and take time for you.",
@@ -180,7 +152,6 @@ export const services: Service[] = [
     name: "Private Reformer",
     group: "Private sessions",
     category: "Private session",
-    illustration: "sculpt",
     price: "₦50,000 per private session",
     description:
       "A personal reformer session with your instructor guiding every movement. Spring-loaded resistance sculpts the core, glutes and legs, with the setup, pace and intensity adapted to your body, your level and your goals.",
@@ -189,7 +160,6 @@ export const services: Service[] = [
     name: "Private Mat Pilates",
     group: "Private sessions",
     category: "Private session",
-    illustration: "sculpt",
     price: "₦35,000 per private session",
     description:
       "A personal mat Pilates session with your instructor’s full attention. Build deep core strength, posture and flexibility, with movement and cues adapted to your level, your body and what you want to achieve.",
@@ -198,7 +168,6 @@ export const services: Service[] = [
     name: "Private Yoga",
     group: "Private sessions",
     category: "Private session",
-    illustration: "sculpt",
     price: "₦35,000 per private session",
     description:
       "A yoga session shaped entirely around you. Whether you want to build strength, ease tension, deepen your practice or simply have space to breathe, your teacher tailors every sequence to your body, pace and goals.",
@@ -207,7 +176,6 @@ export const services: Service[] = [
     name: "Mova Five",
     group: "Memberships",
     category: "5 class pack",
-    illustration: "sculpt",
     price: "From ₦65,500",
     options: [
       { label: "Mat Pilates", price: "₦65,500" },
@@ -222,7 +190,6 @@ export const services: Service[] = [
     name: "Mova Ten",
     group: "Memberships",
     category: "10 class pack",
-    illustration: "sculpt",
     price: "From ₦133,000",
     options: [
       { label: "Mat Pilates", price: "₦133,000" },
@@ -237,7 +204,6 @@ export const services: Service[] = [
     name: "Haus Members",
     group: "Memberships",
     category: "Unlimited",
-    illustration: "sculpt",
     price: "₦300,000",
     duration: "Valid for one month",
     description:
@@ -247,7 +213,6 @@ export const services: Service[] = [
     name: "Discova Mova",
     group: "Memberships",
     category: "Intro offer",
-    illustration: "sculpt",
     price: "₦50,000",
     duration: "Valid for one month",
     description:
@@ -256,7 +221,6 @@ export const services: Service[] = [
   {
     name: "Mova Café",
     category: "Café",
-    illustration: "sculpt",
     description: "Matcha drinks, bubble tea and fruit teas.",
   },
 ];

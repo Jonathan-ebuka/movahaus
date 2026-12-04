@@ -597,7 +597,7 @@ export function BookingFlow() {
               ←
             </button>
           ) : (
-            <Link href={links.book.href} aria-label="All classes and prices" className="grid h-9 w-9 shrink-0 place-items-center rounded-full border border-ink/15 transition-colors hover:border-ink">
+            <Link href={links.home.href} aria-label="Back to home" className="grid h-9 w-9 shrink-0 place-items-center rounded-full border border-ink/15 transition-colors hover:border-ink">
               ←
             </Link>
           )}

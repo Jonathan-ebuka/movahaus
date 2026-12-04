@@ -13,11 +13,11 @@ npm run lint
 
 ## Editing content
 
-All copy lives in `src/content/site.ts` — studio details, the class guide (classes, private sessions, memberships and the café), visit details and the gallery list. The About page copy is in `src/content/about-story.ts`.
+All copy lives in `src/content/site.ts` — studio details, the classes, private sessions, memberships and prices used by the booking page, visit details and the gallery list. The About page copy is in `src/content/about-story.ts`.
 
 ## Booking
 
-`/book` lists every class, private session and membership; each card opens the booking flow at `/book/request?service=<slug>`. The flow (`src/components/booking/BookingFlow.tsx`) builds a basket of sessions, each with its own date, time of day and guests, then takes the visitor’s details and guests’ names and a review, then opens WhatsApp with the request written out for the studio. The WhatsApp number and the note shown to visitors are in `bookingRequest` in `src/content/site.ts`; swap the last step for a real booking or payment service when one is chosen.
+`/book` is the booking flow (`src/components/booking/BookingFlow.tsx`); `/book?service=<slug>` opens it with a service picked. Visitors build a basket of sessions, each with its own date, time of day and guests, add their details and guests’ names, review, then send: the last step opens WhatsApp with the request written out for the studio. The WhatsApp number and the note shown to visitors are in `bookingRequest` in `src/content/site.ts`; swap the last step for a real booking or payment service when one is chosen.
 
 ## Scroll sequence
 

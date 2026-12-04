@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { book, bookingFlowHref, links } from "@/content/site";
+import { book, links } from "@/content/site";
 import { RollText } from "./RollText";
 
 /**
@@ -13,7 +13,7 @@ import { RollText } from "./RollText";
 export function MobileNav() {
   const pathname = usePathname();
   // The booking flow has its own bar at the bottom of the screen.
-  if (pathname.startsWith(bookingFlowHref)) return null;
+  if (pathname === book.href) return null;
 
   return (
     <nav aria-label="Pages" className="fixed bottom-5 left-1/2 z-50 -translate-x-1/2 md:hidden">
