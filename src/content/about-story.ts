@@ -48,7 +48,7 @@ export const aboutStory: CaseStudy = {
     "A unisex studio for reformer, mat Pilates, yoga, Zumba and salsa, with a café for matcha, bubble tea and fruit teas.",
   idea: {
     label: "Inside the Haus",
-    image: { src: "/images/photos/treatment-room.jpg", alt: "Treatment room with a plant and warm cove lighting" },
+    image: { src: "/images/photos/reformer-pose.jpg", alt: "Reformer Pilates pose" },
     paragraphs: [
       "{link} is a unisex Pilates studio at Wabp Plaza in Jahi, Abuja. Our signature classes are Mova Burn on the reformer, Hot Haus on the mat and Flow Haus yoga, with Mama Mova made just for mothers.",
       "Come for a single session, pick up a class pack or join as a Haus Member for unlimited classes. Prefer one-on-one time? Private sessions are designed around you. Then stay for a matcha in the café.",
@@ -62,10 +62,10 @@ export const aboutStory: CaseStudy = {
     { value: 1, label: "Studio and café in Jahi" },
   ],
   gallery: [
-    { src: "/images/photos/treatment-room.jpg", alt: "Treatment room with warm cove lighting" },
+    { src: "/images/photos/m-backbend.jpg", alt: "Three women holding a backbend in low studio light" },
     { src: "/images/photos/reformer-pose.jpg", alt: "Reformer pilates pose" },
-    { src: "/images/photos/candles-oil.jpg", alt: "Candles and a dropper bottle on a wooden tray" },
-    { src: "/images/photos/therapist-silhouette.jpg", alt: "Therapist preparing towels in a backlit room" },
+    { src: "/images/photos/m-silhouette.jpg", alt: "Silhouette of a woman in a side stretch" },
+    { src: "/images/photos/m-sculpt.jpg", alt: "Two women in a class with hand and ankle weights" },
     { src: "/images/photos/mats.jpg", alt: "Rolled exercise mats" },
     { src: "/images/photos/arch-walk.jpg", alt: "Guest walking past an arched doorway" },
     { src: "/images/photos/ball-pose.jpg", alt: "Leg lift with a small Pilates ball" },
