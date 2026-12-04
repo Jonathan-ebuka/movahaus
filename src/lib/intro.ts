@@ -3,7 +3,7 @@
  * visitor moves between pages, so the intro only plays on a fresh opening
  * of the site.
  */
-export const INTRO_PLAYED_KEY = "elara:intro-played";
+export const INTRO_PLAYED_KEY = "mova:intro-played";
 
 export function markIntroPlayed() {
   try {

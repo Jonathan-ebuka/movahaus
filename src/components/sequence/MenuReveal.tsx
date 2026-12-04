@@ -18,7 +18,7 @@ export function MenuReveal({ services, href }: Props) {
   return (
     <div data-menu-reveal className="pointer-events-none absolute inset-0 text-white opacity-0" style={{ zIndex: 8 }}>
       <div className="absolute inset-x-5 top-[20%] text-center sm:inset-x-8">
-        <p className="text-[11px] font-medium tracking-[0.12em] text-white/70 uppercase">Our menu</p>
+        <p className="text-[11px] font-medium tracking-[0.12em] text-white/70 uppercase">Class guide</p>
         <ul className="mt-5 space-y-[0.22em] md:space-y-[0.1em] text-[6.6vw] leading-[1.02] font-medium tracking-[-0.035em] uppercase md:mt-7 md:text-[3.6vw]">
           {services.map((service) => (
             <li key={service.name} data-menu-word className="text-balance" style={{ opacity: DIM }}>
@@ -31,7 +31,7 @@ export function MenuReveal({ services, href }: Props) {
         data-menu-cta
         className="pointer-events-auto absolute bottom-28 left-1/2 -translate-x-1/2 opacity-0 md:bottom-10"
       >
-        <CtaPill label="View the menu" href={href} />
+        <CtaPill label="View the class guide" href={href} />
       </div>
     </div>
   );

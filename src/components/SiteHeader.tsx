@@ -26,7 +26,7 @@ function NavLink({ item, pathname, className = "" }: { item: Item; pathname: str
 function Logo({ className = "" }: { className?: string }) {
   return (
     <Link href="/" className={`pointer-events-auto ${className}`}>
-      <LogoMark className="h-[18px]" />
+      <LogoMark className="h-[13px]" />
     </Link>
   );
 }
@@ -61,8 +61,6 @@ export function SiteHeader() {
           <NavLink item={links.about} pathname={pathname} className="hidden md:inline" />
           <a
             href={book.href}
-            target="_blank"
-            rel="noopener noreferrer"
             className="roll-host pointer-events-auto hidden md:inline"
           >
             <RollText>{book.label}</RollText>

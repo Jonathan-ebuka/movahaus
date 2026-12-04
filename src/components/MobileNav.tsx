@@ -38,8 +38,6 @@ export function MobileNav() {
         })}
         <a
           href={book.href}
-          target="_blank"
-          rel="noopener noreferrer"
           className="roll-host group ml-1 flex items-center gap-2.5 rounded-full bg-white/10 px-4 py-2 transition-[background-color,transform] duration-300 hover:bg-white/15 active:scale-[0.96]"
         >
           <RollText>{book.label}</RollText>

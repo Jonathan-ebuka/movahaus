@@ -4,17 +4,17 @@ import { PageIntro } from "@/components/PageIntro";
 import { CtaPill } from "@/components/CtaPill";
 import { ServiceCard } from "@/components/ServiceCard";
 import { VisitSection } from "@/components/VisitSection";
-import { menu, services, values, whatsapp } from "@/content/site";
+import { menu, phone, services } from "@/content/site";
 
 export const metadata: Metadata = {
-  title: "Menu",
+  title: "Classes",
   description: `${menu.intro} ${services.map((service) => service.name).join(", ")}.`,
 };
 
 const strip = [
   { src: "/images/photos/reformer-weights.jpg", alt: "Light hand weights on a reformer in the sun" },
-  { src: "/images/photos/step-class.jpg", alt: "Step class in silhouette against a warm glow" },
-  { src: "/images/photos/ball-pose.jpg", alt: "Sculpt class leg lift with a small ball" },
+  { src: "/images/photos/step-class.jpg", alt: "A group class in silhouette against a warm glow" },
+  { src: "/images/photos/ball-pose.jpg", alt: "Leg lift with a small Pilates ball" },
 ];
 
 export default function MenuPage() {
@@ -34,18 +34,18 @@ export default function MenuPage() {
         </div>
       </section>
 
-      <section aria-label="Services" className="bg-white px-5 py-16 sm:px-8 sm:py-24">
+      <section aria-label="Classes, memberships and private sessions" className="bg-white px-5 py-16 sm:px-8 sm:py-24">
         <div data-reveal="stagger" className="mx-auto grid max-w-6xl gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {services.map((service, index) => (
             <ServiceCard key={service.name} service={service} index={index} />
           ))}
           <div className="flex flex-col justify-between gap-10 rounded-[10px] bg-umber p-6 text-cream sm:p-7 lg:col-span-2">
-            <p className="text-[12px] font-medium uppercase">Not sure where to start?</p>
+            <p className="text-[12px] font-medium uppercase">{menu.help.label}</p>
             <p className="max-w-xl text-2xl leading-[1.05] font-bold tracking-[-0.03em] uppercase md:text-4xl">
-              {values[0].text}
+              {menu.help.text}
             </p>
             <div>
-              <CtaPill label="Chat on WhatsApp" href={whatsapp.href} external />
+              <CtaPill label={phone.label} href={phone.href} />
             </div>
           </div>
         </div>

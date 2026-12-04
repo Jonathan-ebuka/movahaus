@@ -10,7 +10,7 @@ import { REDUCED_MOTION } from "@/lib/useMediaQuery";
 gsap.registerPlugin(ScrollTrigger, SplitText);
 
 /** Fired by PageTransition when its cover lifts off a new page. */
-export const UNCOVERED_EVENT = "elara:uncovered";
+export const UNCOVERED_EVENT = "mova:uncovered";
 
 /**
  * Entrance animations for anything marked `data-reveal`, each played once as

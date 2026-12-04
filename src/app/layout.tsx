@@ -18,7 +18,7 @@ const interTight = Inter_Tight({
 
 export const metadata: Metadata = {
   title: {
-    default: `${site.name} — Aesthetics, beauty, movement and wellness in Lekki, Lagos`,
+    default: `${site.name} — Pilates studio and café in Jahi, Abuja`,
     template: `%s — ${site.name}`,
   },
   description: site.description,

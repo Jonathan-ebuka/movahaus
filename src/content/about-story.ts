@@ -37,29 +37,29 @@ export type CaseStudy = {
 
 export const aboutStory: CaseStudy = {
   accent: "#6B5A4C",
-  tag: "About Elara Haus",
-  title: ["What started", "as a small", "idea"],
+  tag: "About Mova Haus",
+  title: ["Move, breathe,", "take time", "for you"],
   heroImage: {
     src: "/images/photos/meditation.jpg",
     alt: "A woman meditating on a mat facing tall windows and a tree",
   },
-  meta: { category: "Our story", detail: "Lekki, Lagos · Aesthetics, wellness & movement" },
+  meta: { category: "Our studio", detail: "Jahi, Abuja · Pilates, yoga & café" },
   statement:
-    "One welcoming space for advanced aesthetics, IV therapy, medical weight management and sculpt classes.",
+    "A unisex studio for reformer, mat Pilates, yoga, Zumba and salsa, with a café for matcha, bubble tea and fruit teas.",
   idea: {
-    label: "How it began",
+    label: "Inside the Haus",
     image: { src: "/images/photos/treatment-room.jpg", alt: "Treatment room with a plant and warm cove lighting" },
     paragraphs: [
-      "{link} began with home visits, offering IV therapy and weight management support. What started as a small idea has grown into a thoughtfully designed space in the heart of Lekki, Lagos.",
-      "We want you to feel comfortable asking questions, talking through what you want and choosing treatments that make sense for you. No pressure, no one-size-fits-all approach, just good care and attention to the little things that make a difference.",
+      "{link} is a unisex Pilates studio at Wabp Plaza in Jahi, Abuja. Our signature classes are Mova Burn on the reformer, Hot Haus on the mat and Flow Haus yoga, with Mama Mova made just for mothers.",
+      "Come for a single session, pick up a class pack or join as a Haus Member for unlimited classes. Prefer one-on-one time? Private sessions are designed around you. Then stay for a matcha in the café.",
     ],
-    link: { label: "Elara Haus", href: "https://www.instagram.com/_elarahaus_/" },
+    link: { label: "Mova Haus", href: "https://www.instagram.com/mova_haus_/" },
   },
   stats: [
-    { value: 7, label: "Services on our menu" },
-    { value: 3, label: "Sculpt class formats" },
-    { value: 1, label: "Welcoming space in Lekki" },
-    { value: 0, label: "One-size-fits-all treatments" },
+    { value: 4, label: "Signature classes" },
+    { value: 5, label: "Ways to move: reformer, mat, yoga, Zumba and salsa" },
+    { value: 3, label: "Private session formats" },
+    { value: 1, label: "Studio and café in Jahi" },
   ],
   gallery: [
     { src: "/images/photos/treatment-room.jpg", alt: "Treatment room with warm cove lighting" },
@@ -68,15 +68,15 @@ export const aboutStory: CaseStudy = {
     { src: "/images/photos/therapist-silhouette.jpg", alt: "Therapist preparing towels in a backlit room" },
     { src: "/images/photos/mats.jpg", alt: "Rolled exercise mats" },
     { src: "/images/photos/arch-walk.jpg", alt: "Guest walking past an arched doorway" },
-    { src: "/images/photos/ball-pose.jpg", alt: "Sculpt class leg lift with a small ball" },
+    { src: "/images/photos/ball-pose.jpg", alt: "Leg lift with a small Pilates ball" },
     { src: "/images/photos/reformer-weights.jpg", alt: "Hand weights on a reformer in the sun" },
   ],
   next: {
-    tag: "Next: our menu",
-    title: ["Your guide", "to our", "services"],
+    tag: "Next: class guide",
+    title: ["Your guide", "to our", "classes"],
     color: "#4E5A4A",
-    image: { src: "/images/photos/pilates-class.jpg", alt: "Mat pilates class in warm afternoon light" },
+    image: { src: "/images/photos/pilates-class.jpg", alt: "Mat Pilates class in warm afternoon light" },
     href: "/menu",
-    footer: ["Elara Haus · Lekki, Lagos", "/menu →"],
+    footer: ["Mova Haus · Jahi, Abuja", "/menu →"],
   },
 };
