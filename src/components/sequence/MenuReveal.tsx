@@ -17,8 +17,10 @@ const DIM = 0.22;
 export function MenuReveal({ services, href }: Props) {
   return (
     <div data-menu-reveal className="pointer-events-none absolute inset-0 text-white opacity-0" style={{ zIndex: 8 }}>
-      <div className="absolute inset-x-5 top-[20%] text-center sm:inset-x-8">
-        <ul className="space-y-[0.22em] md:space-y-[0.1em] text-[6.6vw] leading-[1.02] font-medium tracking-[-0.035em] uppercase md:text-[3.6vw]">
+      {/* Phones: larger, more open lines, centred in the space between the
+          hairline and the button. Desktop: a block near the top. */}
+      <div className="absolute inset-x-5 top-[22%] bottom-[12.5rem] flex items-center justify-center text-center sm:inset-x-8 md:bottom-auto md:top-[20%] md:block">
+        <ul className="space-y-[0.42em] text-[min(9vw,4.6vh)] leading-[1.02] font-medium tracking-[-0.035em] uppercase md:space-y-[0.1em] md:text-[3.6vw]">
           {services.map((service) => (
             <li key={service.name} data-menu-word className="text-balance" style={{ opacity: DIM }}>
               {service.name}
