@@ -88,12 +88,12 @@ export function StepPayment({ state, update, assignments, onEdit }: Props) {
       </Panel>
 
       <Panel className="p-5">
-        <p className="mb-3 text-[13px] font-medium text-ink/55">How much to pay now</p>
+        <p className="mb-3 text-[13px] font-medium text-ink/55">How would you like to pay?</p>
         <div className="grid gap-2 sm:grid-cols-2">
           {(
             [
-              { id: "deposit", title: `Deposit (${DEPOSIT_PERCENT}%)`, amount: money.deposit, line: `${naira(money.total - money.deposit)} due at the studio` },
-              { id: "full", title: "Pay in full", amount: money.total, line: "Nothing more to pay" },
+              { id: "deposit", title: `Pay ${DEPOSIT_PERCENT}% to book`, amount: money.deposit, line: `Secures your spot · ${naira(money.total - money.deposit)} due at the studio` },
+              { id: "full", title: "Pay in full now", amount: money.total, line: "All paid · nothing due at the studio" },
             ] as const
           ).map((p) => {
             const on = state.plan === p.id;

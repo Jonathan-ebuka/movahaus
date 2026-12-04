@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
-import { TEST_MODE, paymentMethods } from "@/content/booking";
+import { DEPOSIT_PERCENT, TEST_MODE, paymentMethods } from "@/content/booking";
 import { links, phone } from "@/content/site";
 import {
   ANY_STAFF,
@@ -262,7 +262,7 @@ export function BookingFlow() {
                 </p>
                 <p className="mt-2 text-[32px] font-semibold tracking-[-0.02em]">{naira(money.charge)}</p>
                 <p className="text-[13px] text-ink/55">
-                  {state.plan === "deposit" ? `Deposit, plus ${naira(money.fee)} processing fee` : `Paid in full, plus ${naira(money.fee)} processing fee`}
+                  {state.plan === "deposit" ? `${DEPOSIT_PERCENT}% booking payment, plus ${naira(money.fee)} processing fee` : `Paid in full, plus ${naira(money.fee)} processing fee`}
                 </p>
                 {checkout === "failed" && (
                   <p className="mt-4 rounded-xl bg-[#f6e3dc] px-4 py-3 text-[13px] text-[#7a3422]">The payment didn’t go through and nothing was charged. Please try again.</p>

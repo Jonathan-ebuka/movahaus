@@ -64,8 +64,8 @@ export const DAYS_AHEAD = 28;
 /** Earliest booking from now, in minutes. */
 export const MIN_NOTICE_MINUTES = 120;
 
-/** Share of the total paid up front when paying a deposit. */
-export const DEPOSIT_PERCENT = 50;
+/** Share of the total paid up front to secure a booking; the rest is paid at the studio. */
+export const DEPOSIT_PERCENT = 20;
 
 /**
  * Card processing fee added to the amount paid. These are Paystack's local
