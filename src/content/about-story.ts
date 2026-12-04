@@ -6,8 +6,6 @@
 export type CaseStudy = {
   /** Hero background colour. */
   accent: string;
-  /** Small boxed label above the title. */
-  tag: string;
   /** Hero title, one entry per line. */
   title: string[];
   /** Hero photo (landscape works best). */
@@ -25,7 +23,6 @@ export type CaseStudy = {
   /** Portrait photos for the drag gallery. */
   gallery: { src: string; alt: string }[];
   next: {
-    tag: string;
     title: string[];
     color: string;
     image: { src: string; alt: string };
@@ -37,7 +34,6 @@ export type CaseStudy = {
 
 export const aboutStory: CaseStudy = {
   accent: "#6B5A4C",
-  tag: "About Mova Haus",
   title: ["Move, breathe,", "take time", "for you"],
   heroImage: {
     src: "/images/photos/meditation.jpg",
@@ -72,7 +68,6 @@ export const aboutStory: CaseStudy = {
     { src: "/images/photos/reformer-weights.jpg", alt: "Hand weights on a reformer in the sun" },
   ],
   next: {
-    tag: "Next: class guide",
     title: ["Your guide", "to our", "classes"],
     color: "#4E5A4A",
     image: { src: "/images/photos/pilates-class.jpg", alt: "Mat Pilates class in warm afternoon light" },

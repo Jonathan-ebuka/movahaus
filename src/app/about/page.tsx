@@ -22,7 +22,7 @@ export default function AboutPage() {
       className="flex-1 bg-[#0B0B0B] text-[#F2F2F2]"
       style={{ "--accent": story.accent } as CSSProperties}
     >
-      <CaseHero tag={story.tag} title={story.title} image={story.heroImage} />
+      <CaseHero title={story.title} image={story.heroImage} />
       <MetaBar category={story.meta.category} detail={story.meta.detail} />
       <Statement text={story.statement} />
       <IdeaBlock {...story.idea} />

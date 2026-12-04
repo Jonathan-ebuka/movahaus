@@ -96,7 +96,6 @@ export const book = {
 } as const;
 
 export const menu = {
-  eyebrow: "Class guide",
   heading: "Find your flow",
   intro: "Reformer, mat Pilates, yoga and specials, with single session prices.",
   /** The closing card of the grid. */
@@ -296,7 +295,6 @@ export const gallerySequence = {
 };
 
 export const visit = {
-  eyebrow: "Visit",
   heading: "Come and move with us",
   ctaLabel: "Message us on Instagram",
   questions: "Have a question about a class or membership? Reach out, we’re happy to help.",

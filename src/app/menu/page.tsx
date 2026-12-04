@@ -20,7 +20,7 @@ const strip = [
 export default function MenuPage() {
   return (
     <main id="top" className="flex-1">
-      <PageIntro eyebrow={menu.eyebrow} heading={menu.heading}>
+      <PageIntro heading={menu.heading}>
         <p data-reveal="up" data-reveal-delay="0.3" className="mt-8 max-w-xl text-xl font-medium tracking-[-0.01em] text-umber">{menu.intro}</p>
       </PageIntro>
 
