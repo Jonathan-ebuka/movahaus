@@ -20,19 +20,19 @@ function maskStyle(src: string, aspect: number): CSSProperties {
   };
 }
 
-/** The wordmark. The image file still shows the old ELARA mark until a Mova Haus logo is supplied. */
+/** The MOVA HAUS wordmark. */
 export function Logo({ className = "h-4" }: { className?: string }) {
   return (
     <span
       role="img"
       aria-label="Mova Haus"
       className={`inline-block bg-current align-middle ${className}`}
-      style={maskStyle("/images/logo-elara.png", 921 / 242)}
+      style={maskStyle("/images/logo-mova.png", 2002 / 280)}
     />
   );
 }
 
-/** The clover monogram. Decorative unless given a label. */
+/** The "mh" monogram. Decorative unless given a label. */
 export function Monogram({ className = "h-7", label }: { className?: string; label?: string }) {
   return (
     <span
@@ -40,7 +40,7 @@ export function Monogram({ className = "h-7", label }: { className?: string; lab
       aria-label={label}
       aria-hidden={label ? undefined : true}
       className={`inline-block bg-current ${className}`}
-      style={maskStyle("/images/monogram.png", 617 / 601)}
+      style={maskStyle("/images/monogram.png", 818 / 590)}
     />
   );
 }

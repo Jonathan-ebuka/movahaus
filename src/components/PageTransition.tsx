@@ -112,7 +112,7 @@ export function PageTransition() {
       }`}
       style={{ transitionDuration: `${FADE_MS}ms` }}
     >
-      <Monogram className={`w-12 ${visible ? "animate-[spin_1.4s_linear_infinite]" : ""}`} />
+      <Monogram className={`w-12 ${visible ? "animate-pulse" : ""}`} />
     </div>
   );
 }

@@ -26,7 +26,7 @@ function NavLink({ item, pathname, className = "" }: { item: Item; pathname: str
 function Logo({ className = "" }: { className?: string }) {
   return (
     <Link href="/" className={`pointer-events-auto ${className}`}>
-      <LogoMark className="h-[18px]" />
+      <LogoMark className="h-[13px]" />
     </Link>
   );
 }
