@@ -17,7 +17,7 @@ All copy lives in `src/content/site.ts` — studio details, the class guide (cla
 
 ## Booking
 
-`/book` lists every class, private session and membership; each card opens the booking flow at `/book/request?service=<slug>`. The flow (`src/components/booking/BookingFlow.tsx`) walks through service, date and time, details and review, then opens WhatsApp with the request written out for the studio. The WhatsApp number and the note shown to visitors are in `bookingRequest` in `src/content/site.ts`; swap the last step for a real booking or payment service when one is chosen.
+`/book` lists every class, private session and membership; each card opens the booking flow at `/book/request?service=<slug>`. The flow (`src/components/booking/BookingFlow.tsx`) builds a basket of sessions, each with its own date, time of day and guests, then takes the visitor’s details and guests’ names and a review, then opens WhatsApp with the request written out for the studio. The WhatsApp number and the note shown to visitors are in `bookingRequest` in `src/content/site.ts`; swap the last step for a real booking or payment service when one is chosen.
 
 ## Scroll sequence
 
