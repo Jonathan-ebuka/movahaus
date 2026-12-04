@@ -79,25 +79,18 @@ export const links = {
   home: { label: "Home", href: "/" },
   about: { label: "About", href: "/about" },
   gallery: { label: "Gallery", href: "/gallery" },
-  menu: { label: "Classes", href: "/menu" },
+  book: { label: "Book now", href: "/book" },
 } as const;
 
 /** Footer links, in order. */
-export const nav = [links.about, links.gallery, links.menu] as const;
+export const nav = [links.about, links.gallery, links.book] as const;
 
-/**
- * Booking buttons. They call the studio until online booking (or WhatsApp
- * booking) is confirmed; swap `href` for the booking link then.
- */
-export const book = {
-  label: "Book now",
-  cta: "Call to book",
-  href: phone.href,
-} as const;
+/** Booking buttons go to the Book now page (classes, prices and how to book). */
+export const book = links.book;
 
 export const menu = {
   heading: "Find your flow",
-  intro: "Reformer, mat Pilates, yoga and specials, with single session prices.",
+  intro: "Reformer, mat Pilates, yoga and specials, with single session prices. Call 07039220290 to book.",
   /** The closing card of the grid. */
   help: {
     label: "Which class is right for you?",

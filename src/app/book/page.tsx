@@ -7,7 +7,7 @@ import { VisitSection } from "@/components/VisitSection";
 import { menu, phone, services } from "@/content/site";
 
 export const metadata: Metadata = {
-  title: "Classes",
+  title: "Book now",
   description: `${menu.intro} ${services.map((service) => service.name).join(", ")}.`,
 };
 
@@ -17,7 +17,7 @@ const strip = [
   { src: "/images/photos/ball-pose.jpg", alt: "Leg lift with a small Pilates ball" },
 ];
 
-export default function MenuPage() {
+export default function BookPage() {
   return (
     <main id="top" className="flex-1">
       <PageIntro heading={menu.heading}>
@@ -51,7 +51,7 @@ export default function MenuPage() {
         </div>
       </section>
 
-      <VisitSection hideTextOnMobile hideTextOnDesktop />
+      <VisitSection hideTextOnMobile hideTextOnDesktop cta={{ label: phone.label, href: phone.href }} />
     </main>
   );
 }

@@ -71,7 +71,7 @@ export const aboutStory: CaseStudy = {
     title: ["Your guide", "to our", "classes"],
     color: "#4E5A4A",
     image: { src: "/images/photos/pilates-class.jpg", alt: "Mat Pilates class in warm afternoon light" },
-    href: "/menu",
-    footer: ["Mova Haus · Jahi, Abuja", "/menu →"],
+    href: "/book",
+    footer: ["Mova Haus · Jahi, Abuja", "/book →"],
   },
 };

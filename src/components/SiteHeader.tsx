@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { book, links } from "@/content/site";
+import { links } from "@/content/site";
 import { Logo as LogoMark } from "./Brand";
 import { RollText } from "./RollText";
 
@@ -35,7 +35,7 @@ function Logo({ className = "" }: { className?: string }) {
  * Fixed top bar, drawn in white with `mix-blend-mode: difference` so it reads
  * black over light sections and white over dark ones.
  *
- * Desktop: Gallery and Menu on the left, the logo centred, About and Book on
+ * Desktop: Gallery on the left, the logo centred, About and Book on
  * the right. Phones: the logo and Gallery in the corners; the other links live
  * in the bottom nav pill.
  */
@@ -51,7 +51,6 @@ export function SiteHeader() {
         <div className="flex items-center gap-6">
           <Logo className="md:hidden" />
           <NavLink item={links.gallery} pathname={pathname} className="hidden md:inline" />
-          <NavLink item={links.menu} pathname={pathname} className="hidden md:inline" />
         </div>
 
         <Logo className="hidden md:inline" />
@@ -59,12 +58,7 @@ export function SiteHeader() {
         <div className="flex items-center justify-end gap-6">
           <NavLink item={links.gallery} pathname={pathname} className="md:hidden" />
           <NavLink item={links.about} pathname={pathname} className="hidden md:inline" />
-          <a
-            href={book.href}
-            className="roll-host pointer-events-auto hidden md:inline"
-          >
-            <RollText>{book.label}</RollText>
-          </a>
+          <NavLink item={links.book} pathname={pathname} className="hidden md:inline" />
         </div>
       </nav>
     </header>

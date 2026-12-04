@@ -6,8 +6,8 @@ import { book, links } from "@/content/site";
 import { RollText } from "./RollText";
 
 /**
- * Phone navigation: a black pill fixed at the bottom centre with About, Menu
- * and Book, plus Home on every page except the home page. The current page is shown in brackets, e.g. "[ About ]". Hidden
+ * Phone navigation: a black pill fixed at the bottom centre with About
+ * and Book now, plus Home on every page except the home page. The current page is shown in brackets, e.g. "[ About ]". Hidden
  * from tablet width up, where the top bar carries every link.
  */
 export function MobileNav() {
@@ -16,7 +16,7 @@ export function MobileNav() {
   return (
     <nav aria-label="Pages" className="fixed bottom-5 left-1/2 z-50 -translate-x-1/2 md:hidden">
       <div data-site-chrome className="flex items-center gap-1 rounded-full bg-[#131313] p-1.5 pl-2 text-[13px] font-medium whitespace-nowrap text-white shadow-[0_6px_20px_rgba(0,0,0,0.18)]">
-        {(pathname === "/" ? [links.about, links.menu] : [links.home, links.about, links.menu]).map((item) => {
+        {(pathname === "/" ? [links.about] : [links.home, links.about]).map((item) => {
           const current = item.href === pathname;
           return (
             <Link

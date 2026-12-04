@@ -2,7 +2,7 @@ import { HeroIntro } from "@/components/HeroIntro";
 import { ScrollCue } from "@/components/ScrollCue";
 import { VisitSection } from "@/components/VisitSection";
 import { GallerySequence } from "@/components/sequence/GallerySequence";
-import { book, gallerySequence, hero, links, menuHighlights } from "@/content/site";
+import { book, gallerySequence, hero, menuHighlights, phone } from "@/content/site";
 
 export default function Home() {
   return (
@@ -15,8 +15,8 @@ export default function Home() {
           mobileImages={hero.mobileBackgrounds}
           intro={hero.intro}
           tiles={hero.tiles}
-          book={{ label: book.cta, href: book.href }}
-          menu={{ label: links.menu.label, href: links.menu.href }}
+          book={{ label: book.label, href: book.href }}
+          call={{ label: phone.label, href: phone.href }}
         />
 
         <GallerySequence
@@ -25,7 +25,7 @@ export default function Home() {
           focus={gallerySequence.focus}
           marker={gallerySequence.marker}
           services={menuHighlights}
-          menuHref={links.menu.href}
+          menuHref={book.href}
         />
 
         <VisitSection />

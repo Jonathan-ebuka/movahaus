@@ -30,7 +30,7 @@ export function MenuReveal({ services, href }: Props) {
         data-menu-cta
         className="pointer-events-auto absolute bottom-28 left-1/2 -translate-x-1/2 opacity-0 md:bottom-10"
       >
-        <CtaPill label="View the class guide" href={href} />
+        <CtaPill label="Book now" href={href} />
       </div>
     </div>
   );
